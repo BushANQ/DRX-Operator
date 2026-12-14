@@ -1,10 +1,13 @@
 # DRX-Operator
 
+**This product has reached End-of-Life (EOL) and maintenance has been discontinued.**
+**Tips: Due to the performance limitations of the Python version, this project currently serves only as an early proof-of-concept. The next-generation DRX-Operator-Go will deliver a more powerful swarm-based multi-Agent collaboration architecture, higher concurrent execution capabilities, and a significantly higher overall performance ceiling.**
+
 [English](README.md) | [简体中文](README-zh.md)
 
 An autonomous red-team penetration testing expert system — an **Agent-First**, LLM-driven autonomous security testing platform.
 
-**Tips: Due to the performance limitations of the Python version, this project currently serves only as an early proof-of-concept. The next-generation DRX-Operator-Go will deliver a more powerful swarm-based multi-Agent collaboration architecture, higher concurrent execution capabilities, and a significantly higher overall performance ceiling.**
+
 
 [Python 3.10+] [Alpha]
 
